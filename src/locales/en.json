@@ -1,0 +1,8 @@
+{
+  "title": "Vue + PrimeVue + Chart.js — Demo",
+  "description": "Experience showcase: table optimization, dashboards, component customization.",
+  "dashboard": "Dashboard: Monthly Sales",
+  "table": "Optimized Table (10,000 rows)",
+  "language": "Language",
+  "theme": "Theme"
+}
